@@ -1,0 +1,13 @@
+{
+  "title_text": "DISCIPLINE",
+  "default_quality": "DETAILED",
+  "default_speed": 1.0,
+  "canvas_background": [2, 4, 6],
+  "title_header_ratio": 0.175,
+  "margin_ratio": 0.04,
+  "auto_start_on_load": true,
+  "show_construction_patina": true,
+  "construction_final_opacity": 0.16,
+  "export_dpi": 300,
+  "default_output_dir": "output"
+}
